@@ -44,7 +44,6 @@ const urls = [
     { loc: '/partners', priority: '0.8', changefreq: 'weekly' },
     { loc: '/device', priority: '0.7', changefreq: 'weekly' },
     { loc: '/mobilecda', priority: '0.7', changefreq: 'monthly' },
-    { loc: '/mobilecda/privacy-policy', priority: '0.3', changefreq: 'yearly' },
 ];
 
 for (const model of models) {

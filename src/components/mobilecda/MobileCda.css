@@ -106,6 +106,17 @@
     background: rgba(255, 255, 255, 0.1);
 }
 
+@media (max-width: 575.98px) {
+    /* Primary CTA takes its own row; the two secondary buttons share the next one. */
+    #mobilecda .mcda-cta {
+        flex: 1 1 calc(50% - 0.375rem);
+    }
+
+    #mobilecda .mcda-cta-primary {
+        flex-basis: 100%;
+    }
+}
+
 #mobilecda .mcda-hero a:focus-visible,
 #mobilecda .mcda-hero button:focus-visible {
     outline: 3px solid #fff;

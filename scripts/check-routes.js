@@ -5,7 +5,8 @@
 // - Every route in build/sitemap.xml answers 200 with its own <title> and a
 //   meta description, and not the not-found page.
 // - Unknown paths, including unknown /rnd/<slug>, answer 404 with build/404.html.
-// - /product answers 301 to /device; www.alfatuning.app answers 301 to the apex.
+// - /product answers 301 to /device; /mobilecda/privacy-policy answers 301
+//   to https://mobilecda.app/privacy; www.alfatuning.app answers 301 to the apex.
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
@@ -66,6 +67,8 @@ for (const route of unknownRoutes) {
 const redirects = [
     { route: '/product', location: '/device' },
     { route: '/product/', location: '/device' },
+    { route: '/mobilecda/privacy-policy', location: 'https://mobilecda.app/privacy' },
+    { route: '/mobilecda/privacy-policy/', location: 'https://mobilecda.app/privacy' },
     { route: '/rnd?x=1', headers: { host: 'www.alfatuning.app' }, location: 'https://alfatuning.app/rnd?x=1' },
 ];
 for (const { route, headers, location } of redirects) {
