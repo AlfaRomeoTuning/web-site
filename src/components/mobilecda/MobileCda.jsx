@@ -1,10 +1,9 @@
 import { useCallback, useState } from 'react';
 import { Helmet } from 'react-helmet';
-import { Link } from 'react-router';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import { BASE_URL, CONTACT_EMAIL } from '../../config';
+import { BASE_URL, CONTACT_EMAIL, MOBILECDA_APP_URL, MOBILECDA_PRIVACY_URL } from '../../config';
 import Lightbox from '../lightbox/Lightbox';
 import './MobileCda.css';
 
@@ -202,7 +201,8 @@ function MobileCda() {
                                 the part and software numbers the ECU reports.
                             </p>
                             <div className="mcda-actions">
-                                <a href="#screens" className="mcda-cta mcda-cta-primary">See the screens</a>
+                                <a href={MOBILECDA_APP_URL} className="mcda-cta mcda-cta-primary">Open mobileCDA</a>
+                                <a href="#screens" className="mcda-cta mcda-cta-secondary">See the screens</a>
                                 <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('mobileCDA question')}`} className="mcda-cta mcda-cta-secondary">Ask a question</a>
                             </div>
                         </Col>
@@ -306,7 +306,7 @@ function MobileCda() {
                             <ul>
                                 <li>An ELM327-compatible OBD adapter (Bluetooth or Wi-Fi) for diagnostics.</li>
                                 <li>A wiTECH VCI (MicroPod) for flashing.</li>
-                                <li>A mobileCDA account.</li>
+                                <li>A <a href={MOBILECDA_APP_URL} className="mcda-link">mobileCDA account</a> (sign up at mobilecda.app).</li>
                                 <li>An internet connection for ECU lookup and for downloading flash files.</li>
                             </ul>
                         </Col>
@@ -317,7 +317,7 @@ function MobileCda() {
                                 data to our server only to find matching files, and has no analytics or ad SDKs.
                             </p>
                             <p>
-                                <Link to="/mobilecda/privacy-policy" className="mcda-link">Read the mobileCDA Privacy Policy</Link>
+                                <a href={MOBILECDA_PRIVACY_URL} className="mcda-link">Read the mobileCDA Privacy Policy</a>
                             </p>
                             <p>
                                 Questions or problems: <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('mobileCDA support')}`} className="mcda-link">{CONTACT_EMAIL}</a>
