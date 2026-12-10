@@ -34,6 +34,17 @@ test('links to the mobileCDA web app from the hero and the requirements', () => 
     expect(within(needs).getByRole('link', { name: 'mobileCDA account' })).toHaveAttribute('href', MOBILECDA_APP_URL);
 });
 
+test('lists the supported interfaces, including USB OTG', () => {
+    renderPage();
+
+    const adapters = screen.getByRole('region', { name: 'Bluetooth, Wi-Fi and USB OTG interfaces' });
+    expect(within(adapters).getByText(/wiTECH VCI \(MicroPod\), connected over Wi-Fi .* or by USB OTG/)).toBeInTheDocument();
+    expect(within(adapters).getByText(/OpenPort and Scanmatik interfaces also connect over USB OTG/)).toBeInTheDocument();
+
+    const needs = screen.getByRole('region', { name: 'What you need' });
+    expect(within(needs).getByText(/OpenPort or Scanmatik/)).toBeInTheDocument();
+});
+
 test('every screenshot has descriptive alt text', () => {
     renderPage();
 

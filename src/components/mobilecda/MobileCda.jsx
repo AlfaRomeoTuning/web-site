@@ -117,9 +117,10 @@ const FEATURES = [
     {
         id: 'adapters',
         eyebrow: 'Adapters',
-        title: 'Bluetooth and Wi-Fi adapters, or a wiTECH VCI',
+        title: 'Bluetooth, Wi-Fi and USB OTG interfaces',
         body: [
-            'Diagnostics work through ELM327-compatible adapters over Bluetooth or Wi-Fi, such as the vLinker FD. Flashing needs a wiTECH VCI (MicroPod) on the same network.',
+            'Diagnostics work through ELM327-compatible adapters over Bluetooth or Wi-Fi, such as the vLinker FD. Flashing needs a wiTECH VCI (MicroPod), connected over Wi-Fi on the same network or by USB OTG.',
+            'OpenPort and Scanmatik interfaces also connect over USB OTG. USB connections work on Android.',
             'Saved adapters stay in the list, and the app can reconnect to the last one when it starts or after a lost connection.'
         ],
         screen: 'connection'
@@ -251,7 +252,7 @@ function MobileCda() {
                         </Col>
                         <Col lg={7}>
                             <ol className="mcda-steps">
-                                <li><strong>Connect the VCI.</strong> Add the wiTECH VCI by its IP address on the same Wi-Fi network.</li>
+                                <li><strong>Connect the VCI.</strong> Add the wiTECH VCI by its IP address on the same Wi-Fi network, or plug it in over USB OTG on Android.</li>
                                 <li><strong>Identify the ECU.</strong> mobileCDA reads the hardware, software and calibration numbers.</li>
                                 <li><strong>Pick the file.</strong> The server returns the firmware and calibrations that fit that ECU.</li>
                                 <li>
@@ -305,7 +306,8 @@ function MobileCda() {
                             <h2 id="needs-heading">What you need</h2>
                             <ul>
                                 <li>An ELM327-compatible OBD adapter (Bluetooth or Wi-Fi) for diagnostics.</li>
-                                <li>A wiTECH VCI (MicroPod) for flashing.</li>
+                                <li>A wiTECH VCI (MicroPod) for flashing, over Wi-Fi or USB OTG.</li>
+                                <li>For a USB OTG connection on Android, an OpenPort or Scanmatik interface is also supported.</li>
                                 <li>A <a href={MOBILECDA_APP_URL} className="mcda-link">mobileCDA account</a> (sign up at mobilecda.app).</li>
                                 <li>An internet connection for ECU lookup and for downloading flash files.</li>
                             </ul>
