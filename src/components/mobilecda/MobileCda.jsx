@@ -38,28 +38,28 @@ const SCREENS = [
         src: homeShot,
         thumb: homeShotSmall,
         alt: 'mobileCDA home screen with the selected Alfa Romeo Giulia and the Diagnostics, Flashing, Coding and Special functions tools',
-        caption: 'Home: the selected vehicle and the tools available for it.'
+        caption: 'Home: The selected vehicle and the tools available for it.'
     },
     {
         id: 'topology',
         src: topologyShot,
         thumb: topologyShotSmall,
         alt: 'Topology tab showing the BCM gateway, the can_c_fga bus at 500 kbit/s and the ECUs connected to it',
-        caption: 'Topology: the gateway, each CAN bus and the ECUs behind it.'
+        caption: 'Topology: The gateway, each CAN bus and the ECUs behind it.'
     },
     {
         id: 'system-detail',
         src: systemShot,
         thumb: systemShotSmall,
         alt: 'Systems list next to the ECM detail page with Identify, Connect directly, ECU data and fault code actions',
-        caption: 'Systems: protocol and CAN IDs for each ECU, with its data and fault codes on the right.'
+        caption: 'Systems: Protocol and CAN IDs for each ECU, with its data and fault codes on the right.'
     },
     {
         id: 'connection',
         src: connectionShot,
         thumb: connectionShotSmall,
         alt: 'Connection screen with a saved Bluetooth adapter, a saved wiTECH VCI and buttons to add new adapters',
-        caption: 'Connection: saved adapters, Bluetooth scan, Wi-Fi adapters and wiTECH VCI.'
+        caption: 'Connection: Saved adapters, Bluetooth scan, Wi-Fi adapters and wiTECH VCI.'
     },
     {
         id: 'vehicle-select',
@@ -73,7 +73,7 @@ const SCREENS = [
         src: settingsShot,
         thumb: settingsShotSmall,
         alt: 'Settings screen with language, units, theme, CAN bitrate and connection options',
-        caption: 'Settings: language, units, theme, CAN bitrate and auto reconnect.'
+        caption: 'Settings: Language, units, theme, CAN bitrate and auto reconnect.'
     },
     {
         id: 'home-light',
@@ -110,7 +110,7 @@ const FEATURES = [
         title: 'Read and clear fault codes, ECU by ECU',
         body: [
             'Each system shows its bus, diagnostic protocol and request and response CAN IDs. Open one to read and clear its fault codes, choose a diagnostic session, or connect to it directly on the bench.',
-            'Once the ECU is identified, mobileCDA loads its parameters, actions and ECU info (part numbers, software versions and firmware) from the database.'
+            'After it identifies the ECU, mobileCDA loads its parameters, actions and ECU info (part numbers, software versions and firmware) from the database.'
         ],
         screen: 'system-detail'
     },
@@ -120,7 +120,7 @@ const FEATURES = [
         title: 'Bluetooth, Wi-Fi and USB OTG interfaces',
         body: [
             'Diagnostics work through ELM327-compatible adapters over Bluetooth or Wi-Fi, such as the vLinker FD. Flashing needs a wiTECH VCI (MicroPod), connected over Wi-Fi on the same network or by USB OTG.',
-            'OpenPort and Scanmatik interfaces also connect over USB OTG. USB connections work on Android.',
+            'OpenPort and Scanmatik interfaces also connect over USB OTG. USB connections are Android-only.',
             'Saved adapters stay in the list, and the app can reconnect to the last one when it starts or after a lost connection.'
         ],
         screen: 'connection'
@@ -131,7 +131,7 @@ const FEATURES = [
         title: 'Alfa Romeo first, with the rest of the FCA range',
         body: [
             'The vehicle list covers Alfa Romeo, Fiat, Jeep, Chrysler, Dodge, Ram, Lancia, Maserati, Iveco and other brands. Search by brand, model or body code.',
-            'The selected vehicle decides which ECU list and topology the app shows.'
+            'The app shows the ECU list and topology for the vehicle you select.'
         ],
         screen: 'vehicle-select'
     }
@@ -198,8 +198,8 @@ function MobileCda() {
                             <h1 id="mcda-title">Diagnostics and ECU flashing for Alfa Romeo and FCA vehicles</h1>
                             <p className="mcda-lead">
                                 mobileCDA shows the car's network, reads and clears fault codes, reads ECU data,
-                                and flashes ECUs through a wiTECH VCI. Firmware and calibrations are matched to
-                                the part and software numbers the ECU reports.
+                                and flashes ECUs through a wiTECH VCI. The server matches firmware and calibrations
+                                to the part and software numbers the ECU reports.
                             </p>
                             <div className="mcda-actions">
                                 <a href={MOBILECDA_APP_URL} className="mcda-cta mcda-cta-primary">Open mobileCDA</a>
@@ -247,7 +247,7 @@ function MobileCda() {
                             <h2 id="flashing-heading">ECU programming through a wiTECH VCI</h2>
                             <p>
                                 The app sends the ECU's identification data to the Alfa Tuning server, which looks
-                                up matching firmware and calibration files. The file is then written through the VCI.
+                                up matching firmware and calibration files. The app then writes the file through the VCI.
                             </p>
                         </Col>
                         <Col lg={7}>
@@ -275,7 +275,7 @@ function MobileCda() {
                         </Col>
                         <Col md={4}>
                             <h3>Light and dark theme</h3>
-                            <p>Follows the device setting, or pick one in Settings. Text scales with the system font size.</p>
+                            <p>The app follows the device setting, or you can pick a theme in Settings. Text scales with the system font size.</p>
                         </Col>
                         <Col md={4}>
                             <h3>In development</h3>
@@ -307,7 +307,7 @@ function MobileCda() {
                             <ul>
                                 <li>An ELM327-compatible OBD adapter (Bluetooth or Wi-Fi) for diagnostics.</li>
                                 <li>A wiTECH VCI (MicroPod) for flashing, over Wi-Fi or USB OTG.</li>
-                                <li>For a USB OTG connection on Android, an OpenPort or Scanmatik interface is also supported.</li>
+                                <li>OpenPort and Scanmatik interfaces also work, over USB OTG on Android.</li>
                                 <li>A <a href={MOBILECDA_APP_URL} className="mcda-link">mobileCDA account</a> (sign up at mobilecda.app).</li>
                                 <li>An internet connection for ECU lookup and for downloading flash files.</li>
                             </ul>

@@ -42,7 +42,7 @@ test('lists the supported interfaces, including USB OTG', () => {
     expect(within(adapters).getByText(/OpenPort and Scanmatik interfaces also connect over USB OTG/)).toBeInTheDocument();
 
     const needs = screen.getByRole('region', { name: 'What you need' });
-    expect(within(needs).getByText(/OpenPort or Scanmatik/)).toBeInTheDocument();
+    expect(within(needs).getByText(/OpenPort and Scanmatik interfaces also work/)).toBeInTheDocument();
 });
 
 test('every screenshot has descriptive alt text', () => {
@@ -62,11 +62,11 @@ test('opens a screenshot in the lightbox and steps through the gallery', async (
     await user.click(within(gallery).getByRole('button', { name: /Enlarge screenshot: Home:/ }));
 
     const dialog = screen.getByRole('dialog');
-    expect(within(dialog).getByText('Home: the selected vehicle and the tools available for it.')).toBeInTheDocument();
+    expect(within(dialog).getByText('Home: The selected vehicle and the tools available for it.')).toBeInTheDocument();
     expect(within(dialog).getByRole('button', { name: 'Previous image' })).toBeDisabled();
 
     await user.click(within(dialog).getByRole('button', { name: 'Next image' }));
-    expect(within(screen.getByRole('dialog')).getByText(/Topology: the gateway/)).toBeInTheDocument();
+    expect(within(screen.getByRole('dialog')).getByText(/Topology: The gateway/)).toBeInTheDocument();
 
     await user.keyboard('{Escape}');
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
