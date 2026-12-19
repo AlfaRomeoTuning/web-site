@@ -15,6 +15,7 @@ function Navigation() {
             <div className="App" id="navbar">
                 <Navbar
                     className='navbar-top'
+                    expand="md"
                     bg="dark" data-bs-theme="dark">
                     <Container id='container-navbar'>
                         <Navbar.Brand className='navbar-link home-link'>

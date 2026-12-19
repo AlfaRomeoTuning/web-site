@@ -14,18 +14,18 @@ function renderHome() {
 test('introduces Giulia and Stelvio services with a clear primary action', () => {
     renderHome();
     expect(screen.getByRole('heading', { name: 'Software tuning for Alfa Romeo Giulia and Stelvio', level: 1 })).toBeInTheDocument();
-    const services = screen.getByRole('region', { name: 'Choose what you want to change.' });
-    expect(screen.getByRole('link', { name: 'Explore Tuning Services' })).toHaveAttribute('href', `#${services.id}`);
+    const services = screen.getByRole('region', { name: 'Choose what you want to change' });
+    expect(screen.getByRole('link', { name: 'Explore tuning services' })).toHaveAttribute('href', `#${services.id}`);
     expect(within(services).getByText(/Feature availability depends on your vehicle/)).toBeInTheDocument();
 });
 
 test('links each service to its detailed product section', () => {
     renderHome();
     const links = [
-        ['Explore Engine Tuning', '/device#engine-tuning'],
-        ['Explore Transmission Options', '/device#transmission-customization'],
-        ['Explore ABS Customisation', '/device#abs-customisation'],
-        ['Review Module Reset', '/device#module-reset']
+        ['Explore engine tuning', '/device#engine-tuning'],
+        ['Explore transmission options', '/device#transmission-customization'],
+        ['Explore ABS customisation', '/device#abs-customisation'],
+        ['Review module reset', '/device#module-reset']
     ];
     links.forEach(([name, href]) => {
         expect(screen.getByRole('link', { name })).toHaveAttribute('href', href);
@@ -34,9 +34,9 @@ test('links each service to its detailed product section', () => {
 
 test('retains device, R&D, partner and contact paths with real product imagery', () => {
     renderHome();
-    expect(screen.getByRole('link', { name: /Explore the Remote Flasher & Setup Guide/ })).toHaveAttribute('href', '/device#setup-guide');
-    expect(screen.getByRole('link', { name: /Explore the R&D Catalog/ })).toHaveAttribute('href', '/rnd');
-    expect(screen.getByRole('link', { name: /Find a Partner/ })).toHaveAttribute('href', '/partners');
+    expect(screen.getByRole('link', { name: /Explore the remote flasher and setup guide/ })).toHaveAttribute('href', '/device#setup-guide');
+    expect(screen.getByRole('link', { name: /Explore the R&D catalog/ })).toHaveAttribute('href', '/rnd');
+    expect(screen.getByRole('link', { name: /Find a partner/ })).toHaveAttribute('href', '/partners');
     expect(screen.getByRole('link', { name: 'Email Alfa Tuning' })).toHaveAttribute('href', `mailto:${CONTACT_EMAIL}`);
     expect(screen.getByRole('img', { name: /Exploded view of the Alfa Tuning/ })).toBeInTheDocument();
     expect(screen.getByRole('img', { name: /3D model of the Giulia GTAm front bumper/ })).toBeInTheDocument();

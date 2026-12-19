@@ -62,7 +62,7 @@ test('opens a screenshot in the lightbox and steps through the gallery', async (
     await user.click(within(gallery).getByRole('button', { name: /Enlarge screenshot: Home:/ }));
 
     const dialog = screen.getByRole('dialog');
-    expect(within(dialog).getByText('Home: The selected vehicle and the tools available for it.')).toBeInTheDocument();
+    expect(within(dialog).getByText('Home: The selected vehicle and the tools available for it')).toBeInTheDocument();
     expect(within(dialog).getByRole('button', { name: 'Previous image' })).toBeDisabled();
 
     await user.click(within(dialog).getByRole('button', { name: 'Next image' }));

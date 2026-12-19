@@ -1,8 +1,8 @@
 .site-footer {
-    background-color: #111;
-    color: #e6e6e6;
-    margin-top: 4rem;
-    border-top: 1px solid #2a2a2a;
+    background-color: var(--color-ink-900);
+    color: var(--color-on-dark);
+    margin-top: 64px;
+    border-top: 1px solid var(--color-line-dark);
 }
 
 .visually-hidden {
@@ -20,20 +20,20 @@
 .footer-container {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 2.5rem 1.5rem 1.5rem;
+    padding: 40px 24px 24px;
     display: grid;
     grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 2rem;
+    gap: 32px;
 }
 
 .footer-brand .footer-logo-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    color: #fff;
+    gap: 8px;
+    color: var(--color-on-dark);
     text-decoration: none;
-    font-weight: 600;
-    font-size: 1.1rem;
+    font-weight: 500;
+    font-size: 1.125rem;
 }
 
 .footer-logo {
@@ -41,18 +41,17 @@
 }
 
 .footer-tagline {
-    margin-top: 0.75rem;
-    color: #a8a8a8;
-    font-size: 0.9rem;
+    margin-top: 12px;
+    color: var(--color-on-dark-2);
+    font-size: 0.875rem;
     max-width: 28ch;
 }
 
 .footer-col-title {
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #c0392b;
-    margin-bottom: 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-on-dark-2);
+    margin-bottom: 12px;
 }
 
 .footer-nav ul,
@@ -62,25 +61,25 @@
     margin: 0;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 8px;
 }
 
 .footer-nav a,
 .footer-contact a {
-    color: #e6e6e6;
+    color: var(--color-on-dark);
     text-decoration: none;
-    font-size: 0.92rem;
+    font-size: 0.875rem;
 }
 
 .contact-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 8px;
 }
 
 .contact-icon {
     flex-shrink: 0;
-    color: #c0392b;
+    color: var(--color-on-dark-2);
 }
 
 .footer-nav a:hover,
@@ -88,18 +87,19 @@
 .footer-brand .footer-logo-link:hover {
     color: #fff;
     text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
 .footer-bottom {
-    border-top: 1px solid #2a2a2a;
+    border-top: 1px solid var(--color-line-dark);
     text-align: center;
-    padding: 1rem;
+    padding: 16px;
 }
 
 .footer-bottom p {
     margin: 0;
-    color: #8a8a8a;
-    font-size: 0.82rem;
+    color: #8a929c;
+    font-size: 0.8125rem;
 }
 
 @media only screen and (max-width: 800px) {

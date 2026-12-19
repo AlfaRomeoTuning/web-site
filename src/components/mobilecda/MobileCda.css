@@ -6,20 +6,24 @@
 #mobilecda h1,
 #mobilecda h2,
 #mobilecda h3 {
-    font-weight: 650;
-    letter-spacing: -0.025em;
+    font-weight: 500;
     color: var(--color-ink-900);
+}
+
+#mobilecda h1,
+#mobilecda h2 {
+    letter-spacing: -0.02em;
 }
 
 #mobilecda h2 {
     font-size: clamp(1.6rem, 2.8vw, 2.25rem);
     line-height: 1.15;
-    margin-bottom: 1.25rem;
+    margin-bottom: 20px;
 }
 
 #mobilecda h3 {
-    font-size: 1.15rem;
-    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+    margin-bottom: 8px;
 }
 
 #mobilecda p,
@@ -28,43 +32,42 @@
 }
 
 #mobilecda .mcda-section {
-    padding: clamp(3rem, 6vw, 5rem) 0;
-    scroll-margin-top: 2rem;
+    padding: clamp(48px, 6vw, 80px) 0;
+    scroll-margin-top: 32px;
 }
 
 #mobilecda .mcda-eyebrow {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-size: 0.875rem;
+    font-weight: 500;
     color: var(--color-accent-dark);
-    margin-bottom: 1rem;
+    margin-bottom: 12px;
 }
 
 #mobilecda .mcda-muted {
     color: var(--color-ink-500);
 }
 
-/* Hero: dark, matching the app's own dark theme */
+/* Hero: one flat surface in the app's own dark theme, so the screenshot sits on it without an edge */
 #mobilecda .mcda-hero {
     color: #fff;
-    background: radial-gradient(circle at 80% 20%, #1d2a3d 0%, #0b111b 55%, #070b12 100%);
-    padding: clamp(3rem, 7vw, 6rem) 0;
+    background: #0b111b;
+    padding: clamp(48px, 7vw, 96px) 0;
 }
 
 #mobilecda .mcda-hero h1 {
     color: #fff;
-    font-size: clamp(2.1rem, 4.2vw, 3.6rem);
+    font-size: clamp(2.25rem, 4.2vw, 3.5rem);
     line-height: 1.08;
-    margin-bottom: 1.5rem;
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
 }
 
 #mobilecda .mcda-hero .mcda-eyebrow {
-    color: #ffb5b8;
+    color: var(--color-on-dark-2);
 }
 
 #mobilecda .mcda-lead {
-    color: #d5dae1;
+    color: var(--color-on-dark);
     font-size: 1.125rem;
     max-width: 48ch;
 }
@@ -72,8 +75,9 @@
 #mobilecda .mcda-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 1.75rem;
+    align-items: center;
+    gap: 12px 12px;
+    margin-top: 28px;
 }
 
 #mobilecda .mcda-cta {
@@ -81,11 +85,16 @@
     align-items: center;
     justify-content: center;
     min-height: 48px;
-    padding: 0.8rem 1.25rem;
-    font-weight: 600;
+    padding: 12px 20px;
+    font-weight: 500;
     text-decoration: none;
     border: 1px solid transparent;
     border-radius: var(--radius-sm);
+    transition: background-color 160ms var(--ease), border-color 160ms var(--ease), transform 160ms var(--ease);
+}
+
+#mobilecda .mcda-cta:active {
+    transform: scale(0.98);
 }
 
 #mobilecda .mcda-cta-primary {
@@ -94,32 +103,46 @@
 }
 
 #mobilecda .mcda-cta-primary:hover {
-    background: #861218;
+    background: var(--color-accent-hover);
 }
 
 #mobilecda .mcda-cta-secondary {
     color: #fff;
-    border-color: #858b93;
+    border-color: rgba(238, 240, 243, 0.32);
 }
 
 #mobilecda .mcda-cta-secondary:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(238, 240, 243, 0.48);
+}
+
+/* The third hero action is a quiet text link, not a third button */
+#mobilecda .mcda-text-link {
+    margin-left: 8px;
+    padding: 12px 0;
+    color: var(--color-on-dark-2);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 160ms var(--ease);
+}
+
+#mobilecda .mcda-text-link:hover {
+    color: #fff;
 }
 
 @media (max-width: 575.98px) {
-    /* Primary CTA takes its own row; the two secondary buttons share the next one. */
     #mobilecda .mcda-cta {
-        flex: 1 1 calc(50% - 0.375rem);
+        flex: 1 1 calc(50% - 6px);
     }
 
-    #mobilecda .mcda-cta-primary {
-        flex-basis: 100%;
+    #mobilecda .mcda-text-link {
+        margin-left: 0;
     }
 }
 
 #mobilecda .mcda-hero a:focus-visible,
 #mobilecda .mcda-hero button:focus-visible {
-    outline: 3px solid #fff;
+    outline: 2px solid #fff;
     outline-offset: 4px;
 }
 
@@ -132,23 +155,26 @@
     display: block;
     width: 100%;
     padding: 0;
-    border: 1px solid rgba(15, 17, 20, 0.12);
+    border: 1px solid var(--color-line);
     border-radius: var(--radius-md);
     overflow: hidden;
     background: #0b111b;
-    box-shadow: 0 18px 40px rgba(15, 17, 20, 0.18);
+    box-shadow: var(--shadow-soft);
     cursor: zoom-in;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: border-color 160ms var(--ease);
 }
 
 #mobilecda .mcda-hero .mcda-shot-button {
-    border-color: rgba(255, 255, 255, 0.14);
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    border-color: var(--color-line-dark);
+    box-shadow: none;
 }
 
 #mobilecda .mcda-shot-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 22px 48px rgba(15, 17, 20, 0.24);
+    border-color: rgba(15, 17, 20, 0.3);
+}
+
+#mobilecda .mcda-hero .mcda-shot-button:hover {
+    border-color: rgba(238, 240, 243, 0.24);
 }
 
 #mobilecda .mcda-shot-button img {
@@ -160,13 +186,13 @@
 #mobilecda .mcda-shot figcaption {
     font-size: 0.875rem;
     color: var(--color-ink-500);
-    padding-top: 0.75rem;
+    padding-top: 12px;
 }
 
 /* Feature rows */
 #mobilecda .mcda-feature-alt,
 #mobilecda .mcda-flashing {
-    background: #f4f5f6;
+    background: var(--color-surface);
 }
 
 #mobilecda .mcda-feature p {
@@ -174,18 +200,23 @@
 }
 
 #mobilecda .mcda-steps {
-    padding-left: 1.25rem;
+    padding-left: 20px;
     margin: 0;
 }
 
 #mobilecda .mcda-steps li {
-    padding-left: 0.25rem;
-    margin-bottom: 0.9rem;
+    padding-left: 4px;
+    margin-bottom: 12px;
+}
+
+#mobilecda .mcda-steps strong {
+    font-weight: 500;
+    color: var(--color-ink-900);
 }
 
 #mobilecda .mcda-more h3 {
-    border-top: 2px solid var(--color-accent);
-    padding-top: 1rem;
+    border-top: 1px solid var(--color-line);
+    padding-top: 16px;
 }
 
 #mobilecda .mcda-more p {
@@ -196,27 +227,23 @@
 #mobilecda .mcda-gallery {
     list-style: none;
     padding: 0;
-    margin: 2rem 0 0;
+    margin: 32px 0 0;
     display: grid;
-    gap: 1.75rem 1.5rem;
+    gap: 28px 24px;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
 }
 
-#mobilecda .mcda-gallery .mcda-shot-button {
-    box-shadow: var(--shadow-soft);
-}
-
 #mobilecda .mcda-needs {
-    border-top: 1px solid #d8dce1;
+    border-top: 1px solid var(--color-line);
 }
 
 #mobilecda .mcda-needs ul {
-    padding-left: 1.25rem;
+    padding-left: 20px;
 }
 
 #mobilecda .mcda-link {
     color: var(--color-accent-dark);
-    font-weight: 600;
+    font-weight: 500;
     text-underline-offset: 4px;
 }
 
@@ -225,11 +252,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    #mobilecda .mcda-shot-button {
+    #mobilecda .mcda-shot-button,
+    #mobilecda .mcda-cta {
         transition: none;
-    }
-
-    #mobilecda .mcda-shot-button:hover {
-        transform: none;
     }
 }
