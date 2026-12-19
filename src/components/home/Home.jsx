@@ -15,28 +15,28 @@ function Home() {
     const pageDescription = 'Explore Alfa Romeo Giulia and Stelvio engine tuning, transmission updates, ABS customisation, and module services, plus remote flashing and GTA/GTAm R&D.';
     const services = [
         {
-            title: 'Engine Tuning',
+            title: 'Engine tuning',
             description: 'ECU calibration for your engine, hardware, and driving goals. Explore 2.0-litre and Quadrifoglio software options.',
             to: '/device#engine-tuning',
-            action: 'Explore Engine Tuning'
+            action: 'Explore engine tuning'
         },
         {
-            title: 'Transmission Customization',
+            title: 'Transmission customization',
             description: 'Discuss 8HP50 and 8HP75 software options, shift behavior, and coordination with your engine calibration.',
             to: '/device#transmission-customization',
-            action: 'Explore Transmission Options'
+            action: 'Explore transmission options'
         },
         {
-            title: 'ABS Customisation',
+            title: 'ABS customisation',
             description: 'A software-only approach to preventive engine torque reduction, with ABS braking, traction control, and ESC remaining operational.',
             to: '/device#abs-customisation',
-            action: 'Explore ABS Customisation'
+            action: 'Explore ABS customisation'
         },
         {
-            title: 'Module Reset & BCM Cleaning',
+            title: 'Module reset and BCM cleaning',
             description: 'Prepare a BCM for adaptation to another vehicle. Review the required VIN, PROXI, and PIN-based key-transfer steps after cleaning.',
             to: '/device#module-reset',
-            action: 'Review Module Reset'
+            action: 'Review module reset'
         }
     ];
 
@@ -108,8 +108,8 @@ function Home() {
                         tell you which updates fit it.
                     </p>
                     <div className='home-actions'>
-                        <a href="#tuning-services" className='home-cta home-cta-primary'>Explore Tuning Services</a>
-                        <a href={`mailto:${CONTACT_EMAIL}`} className='home-cta home-cta-secondary'>Discuss Your Vehicle</a>
+                        <a href="#tuning-services" className='home-cta home-cta-primary'>Explore tuning services</a>
+                        <a href={`mailto:${CONTACT_EMAIL}`} className='home-cta home-cta-secondary'>Discuss your vehicle</a>
                     </div>
                     <p className="home-platforms">Giulia / Stelvio <span aria-hidden="true"> &middot; </span> Owners &amp; workshops</p>
                 </div>
@@ -121,7 +121,7 @@ function Home() {
                 <Row className="g-4">
                     <Col lg={4}>
                         <p className="home-eyebrow">Software services</p>
-                        <h2 id="home-services-heading">Choose what you want to change.</h2>
+                        <h2 id="home-services-heading">Choose what you want to change</h2>
                         <p>Power delivery, shifting, or module configuration: each starts with a different question.</p>
                         <p className="home-service-note">Feature availability depends on your vehicle, hardware, and current software. Confirm the scope before any update.</p>
                     </Col>
@@ -158,7 +158,7 @@ function Home() {
                             <li><strong>Set up the connection.</strong> Follow the guide and check that the Wi-Fi signal near the car is stable.</li>
                             <li><strong>Agree on the checks.</strong> Decide with Alfa Tuning what to check before and after the update.</li>
                         </ol>
-                        <Link to="/device#setup-guide" className="home-inline-link">Explore the Remote Flasher &amp; Setup Guide<span aria-hidden="true"> &rarr;</span></Link>
+                        <Link to="/device#setup-guide" className="home-inline-link">Explore the remote flasher and setup guide<span aria-hidden="true"> &rarr;</span></Link>
                     </Col>
                 </Row>
             </Container>
@@ -171,7 +171,7 @@ function Home() {
                         <p className="home-eyebrow">Beyond software</p>
                         <h2 id="home-engineering-heading">GTA and GTAm parts, scanned in 3D</h2>
                         <p>Browse Giulia GTA and GTAm 3D scans and models. Each part has several views and shows whether the files can be downloaded or are shared on request.</p>
-                        <Link to="/rnd" className="home-inline-link">Explore the R&amp;D Catalog<span aria-hidden="true"> &rarr;</span></Link>
+                        <Link to="/rnd" className="home-inline-link">Explore the R&amp;D catalog<span aria-hidden="true"> &rarr;</span></Link>
                     </Col>
                     <Col md={7}>
                         <figure className="home-engineering-figure">
@@ -195,7 +195,7 @@ function Home() {
                     <Col md={5} className="home-partner-support">
                         <h3>Looking for specialist support?</h3>
                         <p>The partner list covers Alfa Romeo workshops, parts suppliers, and engineering services.</p>
-                        <Link to="/partners" className="home-inline-link">Find a Partner<span aria-hidden="true"> &rarr;</span></Link>
+                        <Link to="/partners" className="home-inline-link">Find a partner<span aria-hidden="true"> &rarr;</span></Link>
                     </Col>
                 </Row>
             </Container>

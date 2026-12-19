@@ -38,56 +38,56 @@ const SCREENS = [
         src: homeShot,
         thumb: homeShotSmall,
         alt: 'mobileCDA home screen with the selected Alfa Romeo Giulia and the Diagnostics, Flashing, Coding and Special functions tools',
-        caption: 'Home: The selected vehicle and the tools available for it.'
+        caption: 'Home: The selected vehicle and the tools available for it'
     },
     {
         id: 'topology',
         src: topologyShot,
         thumb: topologyShotSmall,
         alt: 'Topology tab showing the BCM gateway, the can_c_fga bus at 500 kbit/s and the ECUs connected to it',
-        caption: 'Topology: The gateway, each CAN bus and the ECUs behind it.'
+        caption: 'Topology: The gateway, each CAN bus and the ECUs behind it'
     },
     {
         id: 'system-detail',
         src: systemShot,
         thumb: systemShotSmall,
         alt: 'Systems list next to the ECM detail page with Identify, Connect directly, ECU data and fault code actions',
-        caption: 'Systems: Protocol and CAN IDs for each ECU, with its data and fault codes on the right.'
+        caption: 'Systems: Protocol and CAN IDs for each ECU, with its data and fault codes on the right'
     },
     {
         id: 'connection',
         src: connectionShot,
         thumb: connectionShotSmall,
         alt: 'Connection screen with a saved Bluetooth adapter, a saved wiTECH VCI and buttons to add new adapters',
-        caption: 'Connection: Saved adapters, Bluetooth scan, Wi-Fi adapters and wiTECH VCI.'
+        caption: 'Connection: Saved adapters, Bluetooth scan, Wi-Fi adapters and wiTECH VCI'
     },
     {
         id: 'vehicle-select',
         src: vehicleShot,
         thumb: vehicleShotSmall,
         alt: 'Vehicle selection with brands on the left and Alfa Romeo 4C, Giulia, Stelvio and Tonale on the right',
-        caption: 'Vehicle selection by brand, model, model year or body code.'
+        caption: 'Vehicle selection by brand, model, model year or body code'
     },
     {
         id: 'settings',
         src: settingsShot,
         thumb: settingsShotSmall,
         alt: 'Settings screen with language, units, theme, CAN bitrate and connection options',
-        caption: 'Settings: Language, units, theme, CAN bitrate and auto reconnect.'
+        caption: 'Settings: Language, units, theme, CAN bitrate and auto reconnect'
     },
     {
         id: 'home-light',
         src: homeLightShot,
         thumb: homeLightShotSmall,
         alt: 'mobileCDA home screen in the light theme',
-        caption: 'Light theme.'
+        caption: 'Light theme'
     },
     {
         id: 'system-detail-light',
         src: systemLightShot,
         thumb: systemLightShotSmall,
         alt: 'Systems list and ECM detail page in the light theme',
-        caption: 'Systems and ECU detail in the light theme.'
+        caption: 'Systems and ECU detail in the light theme'
     }
 ];
 
@@ -204,7 +204,7 @@ function MobileCda() {
                             <div className="mcda-actions">
                                 <a href={MOBILECDA_APP_URL} className="mcda-cta mcda-cta-primary">Open mobileCDA</a>
                                 <a href="#screens" className="mcda-cta mcda-cta-secondary">See the screens</a>
-                                <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('mobileCDA question')}`} className="mcda-cta mcda-cta-secondary">Ask a question</a>
+                                <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('mobileCDA question')}`} className="mcda-text-link">Ask a question</a>
                             </div>
                         </Col>
                         <Col lg={7}>

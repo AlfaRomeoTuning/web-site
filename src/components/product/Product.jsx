@@ -42,29 +42,29 @@ function Product() {
 
     const features = [
         {
-            title: "Engine Tuning",
+            title: "Engine tuning",
             description: "Explore engine tuning for Alfa Romeo Giulia and Stelvio, from 2.0-litre ECU calibration to Quadrifoglio software options. Availability depends on your engine, hardware, and current software.",
             href: "#engine-tuning",
             linkText: "Explore Giulia and Stelvio engine tuning"
         },
         {
-            title: "Transmission Customization",
+            title: "Transmission customization",
             description: "Explore transmission software options for your Giulia or Stelvio, including 8HP50 and 8HP75 compatibility, shift behavior, and selected Launch Control or GTAm-related updates.",
             href: "#transmission-customization",
             linkText: "Explore Giulia and Stelvio transmission customization"
         },
         {
-            title: "ABS Customisation",
+            title: "ABS customisation",
             description: "Address ABS-requested preventive engine torque reduction with a software-only tune for Giulia and Stelvio, across all engines and driving modes. ABS braking, traction control, and ESC remain operational.",
             href: "#abs-customisation",
             linkText: "Explore Giulia and Stelvio ABS customisation"
         },
         {
-            title: "Shift Paddles Fix",
+            title: "Shift paddles fix",
             description: "Software upgrade of Transmission Control Module (TCM) to fix non-working shift paddles in Race mode."
         },
         {
-            title: "Race Mode Fix",
+            title: "Race mode fix",
             description: "Software upgrade of Drivetrain Control Module (DTCM) to activate race mode."
         },
         {
@@ -72,7 +72,7 @@ function Product() {
             description: "Software upgrade of Engine Control Module (ECM) to disable faulty EVAP system."
         },
         {
-            title: "Component Compatibility",
+            title: "Component compatibility",
             description: "Configure modules to work with a retrofitted ETM and other added hardware."
         },
         {
@@ -81,12 +81,12 @@ function Product() {
             description: "Fix the RFHUB fault B1042-42 - Control unit faulty (EEPROM), which may appear after key programming or PIN reading. Contact Alfa Tuning with your vehicle details and fault report to confirm the repair."
         },
         {
-            title: "Module Reset",
+            title: "Module reset",
             id: "module-reset",
             description: "Clear stored VIN data and reset the BCM (Body Computer Module) to a virgin state for use in another vehicle. After cleaning, you must write the new VIN and PROXI configuration, then transfer the secret keys from RFHUB to BCM using the vehicle's PIN. Check compatibility first; cleaning does not complete the setup."
         },
         {
-            title: "Other Software Changes",
+            title: "Other software changes",
             description: "Other module updates on request. Tell us what you want to change and we will check whether your car supports it."
         }
     ];
@@ -205,7 +205,7 @@ function Product() {
                             </div>
                         </Col>
                         <Col sm={12} md={7} className="text-column">
-                            <h1>Remote Flashing Device for Giulia and Stelvio</h1>
+                            <h1>Remote flashing device for Giulia and Stelvio</h1>
                             <p className="subtitle">Engine, transmission, and module software, flashed over Wi-Fi</p>
                             <p className="description">
                                 For owners and workshops who want to update module software without booking workshop time.
@@ -214,8 +214,8 @@ function Product() {
                                 <strong>Note:</strong> Feature availability depends on vehicle setup and module compatibility.
                             </p>
                             <div className="cta-buttons">
-                                <a href="#setup-guide" className="btn btn-primary btn-lg">Open Setup Guide</a>
-                                <Link to="/rnd" className="btn btn-outline-primary btn-lg">Browse Related R&amp;D</Link>
+                                <a href="#setup-guide" className="btn btn-primary btn-lg">Open setup guide</a>
+                                <Link to="/rnd" className="btn btn-outline-primary btn-lg">Browse related R&amp;D</Link>
                             </div>
                         </Col>
                     </Row>
@@ -240,7 +240,7 @@ function Product() {
                         ))}
                     </Row>
                     <div className="service-highlight">
-                        <h3>For Tuning Companies</h3>
+                        <h3>For tuning companies</h3>
                         <p>
                             Tuning companies can use the same device to flash their clients' Alfa Romeo vehicles remotely
                             and offer these updates from their own workshop. <a href={`mailto:${CONTACT_EMAIL}`}>Email us</a> to discuss workshop access.
@@ -251,7 +251,7 @@ function Product() {
 
             <section className="tuning-details-section" id="engine-tuning" aria-labelledby="engine-tuning-heading">
                 <div className="text-container">
-                    <h2 id="engine-tuning-heading">Engine Tuning for Alfa Romeo Giulia and Stelvio</h2>
+                    <h2 id="engine-tuning-heading">Engine tuning for Alfa Romeo Giulia and Stelvio</h2>
                     <p className="description">
                         Engine tuning starts with the car you have and the way you want to use it.
                         For Giulia and Stelvio owners, the discussion should cover power delivery,
@@ -261,7 +261,7 @@ function Product() {
                     </p>
                     <Row className="g-4 mb-4">
                         <Col md={6}>
-                            <h3>2.0-litre Engine Calibration</h3>
+                            <h3>2.0-litre engine calibration</h3>
                             <p>
                                 ECU calibration coordinates functions such as torque requests,
                                 boost control, ignition, and fueling. These settings need to work
@@ -271,7 +271,7 @@ function Product() {
                             </p>
                         </Col>
                         <Col md={6}>
-                            <h3>Quadrifoglio and GTAm Software Options</h3>
+                            <h3>Quadrifoglio and GTAm software options</h3>
                             <p>
                                 Quadrifoglio tuning requires its own compatibility assessment.
                                 Ask about the GTAm-related software options available for your
@@ -282,7 +282,7 @@ function Product() {
                             </p>
                         </Col>
                     </Row>
-                    <h3>From ECU Calibration to Remote Flashing</h3>
+                    <h3>From ECU calibration to remote flashing</h3>
                     <p>
                         Calibration defines how the engine is controlled; flashing writes the
                         agreed software to a compatible module. The Remote Flashing Device
@@ -292,7 +292,7 @@ function Product() {
                         Transmission customization is a separate option, not an automatic part of
                         every engine update.
                     </p>
-                    <h3>Before Discussing Your Tune</h3>
+                    <h3>Before discussing your tune</h3>
                     <ul>
                         <li>Provide the model, model year, engine variant, and current ECU software details if known.</li>
                         <li>Describe installed hardware, previous tuning, and the fuel you normally use.</li>
@@ -306,15 +306,15 @@ function Product() {
                         warranty and insurance implications, before proceeding.
                     </p>
                     <div className="cta-buttons">
-                        <a href={`mailto:${CONTACT_EMAIL}`} className="btn btn-primary">Discuss Your Engine Tune</a>
-                        <a href="#setup-guide" className="btn btn-outline-primary">Review the Flashing Setup Guide</a>
+                        <a href={`mailto:${CONTACT_EMAIL}`} className="btn btn-primary">Discuss your engine tune</a>
+                        <a href="#setup-guide" className="btn btn-outline-primary">Review the flashing setup guide</a>
                     </div>
                 </div>
             </section>
 
             <section className="tuning-details-section" id="transmission-customization" aria-labelledby="transmission-customization-heading">
                 <div className="text-container">
-                    <h2 id="transmission-customization-heading">Transmission Customization for Alfa Romeo Giulia and Stelvio</h2>
+                    <h2 id="transmission-customization-heading">Transmission customization for Alfa Romeo Giulia and Stelvio</h2>
                     <p className="description">
                         Transmission software affects how your Giulia or Stelvio delivers power
                         as well as how quickly it changes gear. The Transmission Control Module (TCM)
@@ -324,7 +324,7 @@ function Product() {
                     </p>
                     <Row className="g-4 mb-4">
                         <Col md={6}>
-                            <h3>8HP50 and 8HP75 Compatibility</h3>
+                            <h3>8HP50 and 8HP75 compatibility</h3>
                             <p>
                                 Start by identifying the gearbox fitted to your car and its current
                                 TCM software. Options for an 8HP50 or 8HP75 must be assessed against
@@ -334,7 +334,7 @@ function Product() {
                             </p>
                         </Col>
                         <Col md={6}>
-                            <h3>Shift Behavior and Engine Coordination</h3>
+                            <h3>Shift behavior and engine coordination</h3>
                             <p>
                                 Shift scheduling, shift feel, and manual-mode response are useful
                                 starting points for a customization discussion. Engine torque delivery
@@ -344,7 +344,7 @@ function Product() {
                             </p>
                         </Col>
                     </Row>
-                    <h3>Launch Control and GTAm-related Software Options</h3>
+                    <h3>Launch Control and GTAm-related software options</h3>
                     <p>
                         Ask whether Launch Control or GTAm-related transmission updates are available
                         for your particular configuration. These are selected options, not features
@@ -353,7 +353,7 @@ function Product() {
                         proceeding. GTAm-related software does not turn the transmission or vehicle
                         into a complete GTAm specification.
                     </p>
-                    <h3>Customization Is Not a Fault Repair</h3>
+                    <h3>Customization is not a fault repair</h3>
                     <p>
                         Report warning messages, rough shifts, or non-working paddles before
                         requesting a tune. Mechanical and diagnostic issues need assessment rather
@@ -361,7 +361,7 @@ function Product() {
                         software fix listed above is a separate compatibility-dependent service;
                         it should not be assumed to be part of every transmission customization.
                     </p>
-                    <h3>Before Discussing Your Transmission Update</h3>
+                    <h3>Before discussing your transmission update</h3>
                     <ul>
                         <li>Provide the model, model year, engine variant, gearbox identification, and TCM software details if known.</li>
                         <li>Describe existing ECU tuning, transmission updates, hardware changes, and any diagnostic faults.</li>
@@ -380,15 +380,15 @@ function Product() {
                         use the setup guide for the Remote Flashing Device connection workflow.
                     </p>
                     <div className="cta-buttons">
-                        <a href={`mailto:${CONTACT_EMAIL}`} className="btn btn-primary">Discuss Your Transmission Update</a>
-                        <a href="#setup-guide" className="btn btn-outline-primary">Review the Flashing Setup Guide</a>
+                        <a href={`mailto:${CONTACT_EMAIL}`} className="btn btn-primary">Discuss your transmission update</a>
+                        <a href="#setup-guide" className="btn btn-outline-primary">Review the flashing setup guide</a>
                     </div>
                 </div>
             </section>
 
             <section className="tuning-details-section" id="abs-customisation" aria-labelledby="abs-customisation-heading">
                 <div className="text-container">
-                    <h2 id="abs-customisation-heading">ABS Customisation for Alfa Romeo Giulia and Stelvio</h2>
+                    <h2 id="abs-customisation-heading">ABS customisation for Alfa Romeo Giulia and Stelvio</h2>
                     <p className="description">
                         Engine torque can be limited by requests from the ABS control unit, not
                         just by the ECU or transmission software. Alfa Tuning offers a software-only
@@ -397,7 +397,7 @@ function Product() {
                     </p>
                     <Row className="g-4 mb-4">
                         <Col md={6}>
-                            <h3>Understanding Preventive Torque Reduction</h3>
+                            <h3>Understanding preventive torque reduction</h3>
                             <p>
                                 In its Quadrifoglio investigation, Squadra Tuning describes the ABS
                                 module requesting an engine torque limit before wheelspin occurs.
@@ -413,7 +413,7 @@ function Product() {
                             </p>
                         </Col>
                         <Col md={6}>
-                            <h3>Our Software-only Solution</h3>
+                            <h3>Our software-only solution</h3>
                             <p>
                                 Our approach uses a software tune, not an added CAN filter,
                                 wiring modification, or external hardware. We can address this
@@ -423,7 +423,7 @@ function Product() {
                             </p>
                         </Col>
                     </Row>
-                    <h3>ABS Braking, Traction Control, and ESC Remain Operational</h3>
+                    <h3>ABS braking, traction control, and ESC remain operational</h3>
                     <p>
                         This customisation targets preventive engine torque reduction; it is not
                         an ABS braking delete or a request to disable traction control or Electronic
@@ -431,7 +431,7 @@ function Product() {
                         operational after the tune. Existing driving-mode behavior still matters:
                         the update does not add driving aids to modes where they are already disabled.
                     </p>
-                    <h3>Before Discussing Your ABS Update</h3>
+                    <h3>Before discussing your ABS update</h3>
                     <ul>
                         <li>Provide the model, model year, engine variant, and ABS software details if known.</li>
                         <li>Describe existing engine or transmission tuning and the driving modes in which you notice torque reduction.</li>
@@ -445,8 +445,8 @@ function Product() {
                         insurance implications before proceeding.
                     </p>
                     <div className="cta-buttons">
-                        <a href={`mailto:${CONTACT_EMAIL}`} className="btn btn-primary">Discuss Your ABS Customisation</a>
-                        <a href="#engine-tuning" className="btn btn-outline-primary">Review Related Engine Tuning</a>
+                        <a href={`mailto:${CONTACT_EMAIL}`} className="btn btn-primary">Discuss your ABS customisation</a>
+                        <a href="#engine-tuning" className="btn btn-outline-primary">Review related engine tuning</a>
                     </div>
                 </div>
             </section>
@@ -454,16 +454,16 @@ function Product() {
             {/* Setup Guide Section */}
             <section className='product-guide' id="setup-guide">
                 <div className='text-container'>
-                    <h2>How to Set Up</h2>
+                    <h2>How to set up</h2>
 
                     {/* Prerequisites */}
                     <div className="prerequisites">
-                        <h3>Before You Start</h3>
+                        <h3>Before you start</h3>
                         <ul>
-                            <li>Connect to your <strong>HOME WiFi</strong> if your car is close to your router (Cell phone WiFi may be too slow)</li>
-                            <li>Run a WiFi speedtest near your car to check signal strength</li>
+                            <li>Connect to your <strong>home Wi-Fi</strong> if your car is close to your router (a phone hotspot may be too slow)</li>
+                            <li>Run a Wi-Fi speed test near your car to check signal strength</li>
                             <li>Make sure the internet connection is stable</li>
-                            <li>Activate compatibility mode for 2.4GHz WiFi networks</li>
+                            <li>Activate compatibility mode for 2.4 GHz Wi-Fi networks</li>
                             <li><strong>Do not plug in and remove the device multiple times</strong></li>
                         </ul>
                     </div>
@@ -478,7 +478,7 @@ function Product() {
                             className={`tab-button ${activeTab === 'android' ? 'active' : ''}`}
                             onClick={() => setActiveTab('android')}
                         >
-                            Android Setup
+                            Android setup
                         </button>
                         <button
                             id="tab-ios"
@@ -488,7 +488,7 @@ function Product() {
                             className={`tab-button ${activeTab === 'ios' ? 'active' : ''}`}
                             onClick={() => setActiveTab('ios')}
                         >
-                            iOS Setup
+                            iOS setup
                         </button>
                     </div>
 
@@ -500,7 +500,7 @@ function Product() {
                             role="tabpanel"
                             aria-labelledby="tab-android"
                         >
-                            <h3 id='android'>Android Setup Instructions</h3>
+                            <h3 id='android'>Android setup instructions</h3>
                             <div className="instruction-list">
                                 <InstructionStep
                                     number="1"
@@ -525,14 +525,14 @@ function Product() {
                                 />
                                 <InstructionStep
                                     number="4"
-                                    title="Configure Wi-Fi Hotspot"
+                                    title="Configure Wi-Fi hotspot"
                                     description="Tap on 'Wi-Fi Hotspot' or 'Portable Wi-Fi hotspot', then 'Set up Wi-Fi hotspot' or 'Configure'."
                                     imageSrc={configureMobileHotspotImage}
                                     imageAlt="Configure hotspot settings"
                                 />
                                 <InstructionStep
                                     number="5"
-                                    title="Set Network Name & Password"
+                                    title="Set network name and password"
                                     description={
                                         <>
                                             <div><strong>Network Name:</strong> Enter "AlfaRomeoFlasher"</div>
@@ -542,14 +542,14 @@ function Product() {
                                 />
                                 <InstructionStep
                                     number="6"
-                                    title="Enable Hotspot"
+                                    title="Enable hotspot"
                                     description="Tap 'Save' or 'Apply', then toggle the switch to turn on the Wi-Fi hotspot."
                                     imageSrc={curtainImage}
                                     imageAlt="Hotspot toggle switch"
                                 />
                                 <InstructionStep
                                     number="7"
-                                    title="Connect Your Device"
+                                    title="Connect your device"
                                     description="Look for 'AlfaRomeoFlasher' on your portable device and connect using password 'password'."
                                 />
                             </div>
@@ -574,7 +574,7 @@ function Product() {
                             role="tabpanel"
                             aria-labelledby="tab-ios"
                         >
-                            <h3 id="ios">iOS Setup Instructions</h3>
+                            <h3 id="ios">iOS setup instructions</h3>
                             <div className="instruction-list">
                                 <InstructionStep
                                     number="1"
@@ -599,21 +599,21 @@ function Product() {
                                 />
                                 <InstructionStep
                                     number="4"
-                                    title="Change Device Name"
+                                    title="Change device name"
                                     description="Go to Settings → General → About → Name and change the device name to 'AlfaRomeoFlasher'."
                                     imageSrc={rename1Image}
                                     imageAlt="Device name settings"
                                 />
                                 <InstructionStep
                                     number="5"
-                                    title="Set Wi-Fi Password"
+                                    title="Set Wi-Fi password"
                                     description="Tap on 'Wi-Fi Password' and enter 'password' as the password, then tap 'Done'."
                                     imageSrc={personalHotspotConfigure2Image}
                                     imageAlt="WiFi password configuration"
                                 />
                                 <InstructionStep
                                     number="6"
-                                    title="Connect Your Device"
+                                    title="Connect your device"
                                     description="Look for 'AlfaRomeoFlasher' on your portable device and connect using password 'password'."
                                 />
                             </div>
@@ -646,7 +646,7 @@ function InstructionStep({ number, title, description, imageSrc, imageAlt }) {
     return (
         <div className="instruction-step">
             <div className="step-header">
-                <div className="step-number">{number}</div>
+                <div className="step-number">{String(number).padStart(2, '0')}</div>
                 <h4>{title}</h4>
             </div>
             <div className="step-body">

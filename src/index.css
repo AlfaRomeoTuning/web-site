@@ -3,12 +3,21 @@
   --color-ink-700: #2b3138;
   --color-ink-500: #58626f;
   --color-paper: #ffffff;
+  --color-surface: #f4f5f6;
+  --color-line: rgba(15, 17, 20, 0.1);
+  --color-on-dark: #eef0f3;
+  --color-on-dark-2: #b8c0c9;
+  --color-line-dark: rgba(238, 240, 243, 0.1);
+  /* Alfa red. The bright one is for strokes on dark; text and buttons on light use the dark one. */
   --color-accent: #e32027;
   --color-accent-dark: #a6171d;
+  --color-accent-hover: #861218;
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
-  --shadow-soft: 0 6px 18px rgba(15, 17, 20, 0.08);
+  --shadow-soft: 0 8px 24px rgba(15, 17, 20, 0.06);
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body {

@@ -6,14 +6,19 @@
 #home h1,
 #home h2,
 #home h3 {
-    font-weight: 650;
-    letter-spacing: -0.025em;
+    font-weight: 500;
+    color: var(--color-ink-900);
+}
+
+#home h1,
+#home h2 {
+    letter-spacing: -0.02em;
 }
 
 #home h2 {
     font-size: clamp(1.75rem, 3vw, 2.5rem);
     line-height: 1.15;
-    margin-bottom: 1.25rem;
+    margin-bottom: 20px;
 }
 
 #home p {
@@ -21,16 +26,14 @@
 }
 
 #home .home-section {
-    padding: clamp(3rem, 6vw, 5rem) 0;
+    padding: clamp(48px, 6vw, 80px) 0;
 }
 
 #home .home-eyebrow {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-size: 0.875rem;
+    font-weight: 500;
     color: var(--color-accent-dark);
-    margin-bottom: 1rem;
+    margin-bottom: 12px;
 }
 
 #home .home-hero {
@@ -39,7 +42,7 @@
     background-image: linear-gradient(90deg, rgba(15, 17, 20, 0.97) 0%, rgba(15, 17, 20, 0.9) 35%, rgba(15, 17, 20, 0.1) 100%), url(../../assets/background2.jpg);
     background-size: cover;
     background-position: center;
-    padding: clamp(3rem, 7vw, 6.5rem) 0;
+    padding: clamp(48px, 7vw, 104px) 0;
 }
 
 #home .home-hero-copy {
@@ -47,17 +50,22 @@
 }
 
 #home .home-hero .home-eyebrow {
-    color: #ffb5b8;
+    color: var(--color-on-dark-2);
+}
+
+#home .home-hero h1 {
+    color: #fff;
 }
 
 #home h1 {
-    font-size: clamp(2.3rem, 4.7vw, 4.25rem);
+    font-size: clamp(2.25rem, 4.7vw, 4.25rem);
     line-height: 1.06;
-    margin-bottom: 1.5rem;
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
 }
 
 #home .home-lead {
-    color: #e0e3e7;
+    color: var(--color-on-dark);
     font-size: 1.125rem;
     max-width: 47ch;
 }
@@ -65,8 +73,8 @@
 #home .home-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
-    margin: 1.75rem 0;
+    gap: 12px;
+    margin: 28px 0;
 }
 
 #home .home-cta {
@@ -74,11 +82,16 @@
     justify-content: center;
     align-items: center;
     min-height: 48px;
-    padding: 0.8rem 1.25rem;
-    font-weight: 600;
+    padding: 12px 20px;
+    font-weight: 500;
     text-decoration: none;
     border: 1px solid transparent;
     border-radius: var(--radius-sm);
+    transition: background-color 160ms var(--ease), border-color 160ms var(--ease), transform 160ms var(--ease);
+}
+
+#home .home-cta:active {
+    transform: scale(0.98);
 }
 
 #home .home-cta-primary {
@@ -87,21 +100,22 @@
 }
 
 #home .home-cta-primary:hover {
-    background: #861218;
+    background: var(--color-accent-hover);
 }
 
 #home .home-cta-secondary {
     color: #fff;
-    border-color: #858b93;
+    border-color: rgba(238, 240, 243, 0.32);
 }
 
 #home .home-cta-secondary:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(238, 240, 243, 0.48);
 }
 
 #home a:focus-visible {
-    outline: 3px solid var(--color-accent);
-    outline-offset: 5px;
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
 }
 
 #home .home-hero a:focus-visible,
@@ -110,55 +124,58 @@
 }
 
 #home .home-platforms {
-    color: #c6cbd1;
-    font-size: 0.85rem;
+    color: var(--color-on-dark-2);
+    font-size: 0.875rem;
     margin: 0;
 }
 
 #home .home-services {
-    scroll-margin-top: 2rem;
+    scroll-margin-top: 32px;
 }
 
 #home .home-service-note {
     color: var(--color-ink-500);
     border-left: 2px solid var(--color-accent);
-    padding-left: 1rem;
-    font-size: 0.9rem;
+    padding-left: 16px;
+    font-size: 0.875rem;
 }
 
 #home .home-service-row {
     display: flex;
-    gap: 1.5rem;
-    padding: 1.5rem 0;
-    border-top: 1px solid #d8dce1;
+    gap: 24px;
+    padding: 24px 0;
+    border-top: 1px solid var(--color-line);
 }
 
 #home .home-service-row:last-child {
-    border-bottom: 1px solid #d8dce1;
+    border-bottom: 1px solid var(--color-line);
 }
 
+/* Part-number style index, shared with the device setup steps */
 #home .home-service-number {
-    color: var(--color-accent-dark);
-    font-size: 0.85rem;
+    flex: 0 0 24px;
+    color: var(--color-ink-500);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
     font-variant-numeric: tabular-nums;
-    padding-top: 0.35rem;
+    padding-top: 6px;
 }
 
 #home .home-service-row h3 {
-    font-size: 1.35rem;
-    margin-bottom: 0.5rem;
+    font-size: 1.375rem;
+    margin-bottom: 8px;
 }
 
 #home .home-service-row p {
     max-width: 65ch;
-    margin-bottom: 0.5rem;
+    margin-bottom: 8px;
 }
 
 #home .home-inline-link {
     display: inline-block;
     color: var(--color-accent-dark);
-    font-weight: 600;
-    padding: 0.6rem 0;
+    font-weight: 500;
+    padding: 8px 0;
     text-decoration-thickness: 1px;
     text-underline-offset: 4px;
 }
@@ -168,7 +185,7 @@
 }
 
 #home .home-device {
-    background: #f4f5f6;
+    background: var(--color-surface);
 }
 
 #home .home-device img {
@@ -176,35 +193,52 @@
 }
 
 #home .home-steps {
-    padding-left: 1.25rem;
+    padding-left: 20px;
     line-height: 1.7;
 }
 
 #home .home-steps li {
-    padding-left: 0.25rem;
-    margin-bottom: 0.75rem;
+    padding-left: 4px;
+    margin-bottom: 12px;
+}
+
+#home .home-steps strong {
+    font-weight: 500;
+    color: var(--color-ink-900);
 }
 
 #home .home-engineering-figure {
     margin: 0;
-    border: 1px solid #d8dce1;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-md);
+    overflow: hidden;
 }
 
 #home .home-engineering-figure figcaption {
-    padding: 1rem;
-    border-top: 1px solid #d8dce1;
-    font-size: 0.85rem;
+    padding: 16px;
+    border-top: 1px solid var(--color-line);
+    font-size: 0.875rem;
     color: var(--color-ink-500);
 }
 
 #home .home-contact {
     background: var(--color-ink-900);
-    color: #e0e3e7;
+    color: var(--color-on-dark);
 }
 
-#home .home-contact .home-eyebrow,
+#home .home-contact h2,
+#home .home-contact h3 {
+    color: #fff;
+}
+
+#home .home-contact .home-eyebrow {
+    color: var(--color-on-dark-2);
+}
+
 #home .home-contact .home-inline-link {
-    color: #ffb5b8;
+    color: var(--color-on-dark);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
 }
 
 #home .home-contact .home-inline-link:hover {
@@ -212,8 +246,8 @@
 }
 
 #home .home-partner-support {
-    border-left: 1px solid #454a52;
-    padding-left: 2rem;
+    border-left: 1px solid var(--color-line-dark);
+    padding-left: 32px;
     align-self: center;
 }
 
@@ -231,13 +265,13 @@
     }
 
     #home .home-service-row {
-        gap: 1rem;
+        gap: 16px;
     }
 
     #home .home-partner-support {
         border-left: 0;
-        border-top: 1px solid #454a52;
-        padding: 1.5rem 0.75rem 0;
+        border-top: 1px solid var(--color-line-dark);
+        padding: 24px 0 0;
     }
 }
 
